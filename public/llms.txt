@@ -1,0 +1,17 @@
+# Shortlist AI
+
+> B2A (Business-to-Agent) Website Readiness Auditor for B2B SaaS teams. We audit marketing sites across 10 deterministic checkpoints and ship deployment-ready fixes: verified /llms.txt, SoftwareApplication & FAQPage JSON-LD schema, and agent-readable HTML.
+
+## Core Offerings
+- [Free 2-Gap Teaser Audit ($0)](https://shortlistai.com/#pricing): Public scan snapshot identifying 2 concrete high-impact B2A gaps with plain-English priority notes.
+- [Quick Fix Pack ($50)](https://shortlistai.com/#pricing): Complete 10-point B2A audit report, custom verified /llms.txt draft, SoftwareApplication & FAQPage JSON-LD drafts, and prioritized fix checklist (~24-48h delivery).
+- [Full Implementation ($200)](https://shortlistai.com/#pricing): Everything in Quick Fix Pack plus implementation-ready files, PR guidance, refined HTML pricing & FAQ copy recommendations, robots.txt & sitemap verification, and one post-deploy re-audit check.
+
+## Methodology & Sample Data
+- [10-Point B2A Checklist](https://shortlistai.com/#checklist): Deterministic checks covering AI crawler access in robots.txt, /llms.txt availability, explicit HTML pricing, JSON-LD schema, SSR/non-JS content, value proposition clarity, semantic HTML, FAQ & trust signals, form/CTA accessibility, and XML sitemap availability.
+- [Public Sample Audit: senja.io](https://shortlistai.com/#sample-audit): Public demonstration scan (Dec 2026) scoring 8.0/10 — senja.io is not a paying client.
+- [Deliverable Templates](https://shortlistai.com/#deliverables): Production-ready /llms.txt, SoftwareApplication JSON-LD, and FAQPage JSON-LD examples.
+
+## Contact
+- Website: https://shortlistai.com
+- Email: hello@shortlistai.com
